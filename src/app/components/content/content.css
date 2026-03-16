@@ -1,0 +1,20 @@
+.historia{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: black;
+    border: 2px solid red;
+    border-radius: 15px;
+    color: white;
+    line-height: 1.6;
+}
+
+.historia h2{
+    color: red;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.historia p{
+    margin-bottom: 15px;
+}

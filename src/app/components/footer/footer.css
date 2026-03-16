@@ -1,0 +1,20 @@
+.footer{
+    margin-top: 40px;
+    padding: 25px;
+    text-align: center;
+
+    background-color: black;
+    border-top: 2px solid red;
+
+    color: white;
+}
+
+.footer p{
+    margin: 6px 0;
+}
+
+.frase{
+    margin-top: 15px;
+    color: red;
+    font-style: italic;
+}

@@ -1,0 +1,51 @@
+body{
+    
+    margin: 0;
+    background-color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card{
+    max-width: 800px;
+    width: 90%;
+    margin: 50px auto;
+    border: 2px solid red;
+    border-radius: 20px;
+    padding: 30px;
+    background-color: black;
+    box-shadow: 0px 10px 30px rgba(255,0,0,0.4);
+    text-align: center;
+}
+
+.banner{
+    display: flex;
+    justify-content: center;
+}
+
+.banner img{
+    width: 100%;
+    border-radius: 15px;
+    border: 2px solid red;
+    transition: transform 0.3s ease;
+}
+
+
+.banner img:hover{
+    transform: scale(1.03);
+}
+
+.text{
+    margin-top: 30px;
+}
+
+.text p{
+    margin: 10px 0;
+    color: white;
+    font-size: 20px;
+}
+
+
+.text p:first-child{
+    color: red;
+    font-weight: bold;
+}
